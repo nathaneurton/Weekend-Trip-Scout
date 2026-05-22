@@ -1,3 +1,4 @@
+<img width="708" height="199" alt="image" src="https://github.com/user-attachments/assets/48eb05be-1fe5-4d75-931a-7ae25617023c" />
 # Weekend Trip Scout V1
 
 An automated pipeline that emails me every Wednesday with the cheapest direct flights from Charlotte for that weekend, sorted by price.
